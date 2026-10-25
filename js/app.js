@@ -134,7 +134,7 @@ function mensagem(){
     if(l.obs)m+=`   • Obs: ${l.obs}\n`;
     m+=`   💰 ${brl(unit(l)*l.qtd)}\n\n`});
   m+=`${L}\n`;
-  if(ent)m+=`🛵 Taxa de entrega: ${brl(t)}\n`;
+  if(ent)m+=t?`🛵 Taxa de entrega: ${brl(t)}\n`:`🛵 Entrega grátis\n`;
   m+=`*TOTAL: ${brl(subtotal()+t)}*\n\n`;
   m+=`*👤 Cliente:* ${val('cli')}\n${tipo()==='Mesa'?'':`*📞 Contato:* ${val('tel')}\n`}`;
   if(ent){let e=`${val('rua')}, ${val('num')} - ${val('bairro')}`;if(val('comp'))e+=`, ${val('comp')}`;if(val('ref'))e+=` (Ref: ${val('ref')})`;m+=`*📍 Endereço:* ${e}\n`}
