@@ -3,7 +3,7 @@ const CONFIG={
   nome:"Kakaio Lanches",
   logo:null,                              // URL da logo (ex.: "img/logo.png")
   avisoImagens:"Imagens meramente ilustrativas. Em breve, fotos reais dos nossos lanches.", // aparece acima do cardápio; deixe "" para esconder
-  whatsapp:"5584996263793",
+  whatsapp:"5584982002076",
   firebase:{
     apiKey:"AIzaSyDSRJYFhQrZFnrFtMKEM5yn58xnxWa8rRY",
     authDomain:"kakaiolanches-2ae01.firebaseapp.com",
